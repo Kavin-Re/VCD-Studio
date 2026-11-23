@@ -1,5 +1,9 @@
 # VCD-Studio
 
+> **Status: frozen, 2026-11-23.** It works on the demo dumps and the test files; no new features are
+> planned. **Not done:** a stretch of everyday use on real design dumps, which is what would show what is
+> missing. GTKWave and Surfer do much more; this viewer's whole case is that nothing has to be installed.
+
 [![CI](https://github.com/Kavin-Re/VCD-Studio/actions/workflows/ci.yml/badge.svg)](https://github.com/Kavin-Re/VCD-Studio/actions/workflows/ci.yml)
 ![single file](https://img.shields.io/badge/app-one%20HTML%20file-blue)
 ![dependencies](https://img.shields.io/badge/runtime%20dependencies-none-brightgreen)
@@ -183,6 +187,8 @@ The app is a static file, so either option works:
 
 ## Roadmap
 
+Frozen on 2026-11-23; these ideas are not scheduled.
+
 - FST reading (would need a WebAssembly decoder; breaks the "no dependencies" property unless inlined).
 - Parsing in a Web Worker so that very large files do not block input at all.
 - Signal groups / dividers and a way to save them.
@@ -190,5 +196,4 @@ The app is a static file, so either option works:
 
 ## License
 
-No license file has been added yet, so default copyright applies. If you want others to reuse this, add one
-(MIT is the usual choice for a tool like this).
+Copyright 2026 Kavin K K. Licensed under the [Apache License, Version 2.0](LICENSE); see also [NOTICE](NOTICE).
